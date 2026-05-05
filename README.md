@@ -6,7 +6,8 @@ Build an environment with Anaconda to install required packages.
 ```
 conda create -n CATeye python=3.8.18
 conda activate CATeye
-pip install -r requirement.txt```
+pip install -r requirement.txt
+```
 
 ## Dataset
 [Elliptic](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set)
@@ -14,5 +15,4 @@ pip install -r requirement.txt```
 ## Usage
 ```
 python main.py  --seed 24 --target_date 'elliptic' --gpu 0
-
 ```
